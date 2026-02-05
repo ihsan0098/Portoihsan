@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Video Thumbnails</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #fff;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .thumbnails {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .thumbnail {
+            background: #1a1a2e;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+        .thumbnail:hover {
+            transform: translateY(-5px);
+        }
+        .thumbnail img {
+            width: 100%;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+        }
+        .thumbnail-info {
+            padding: 16px;
+            color: #fff;
+        }
+        .thumbnail-info h3 {
+            font-size: 14px;
+            margin-bottom: 4px;
+            color: #e94560;
+        }
+        .thumbnail-info p {
+            font-size: 12px;
+            color: #a0a0a0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎬 Wedding Cinema Video Thumbnails</h1>
+    <div class="thumbnails">
+        <!-- Thumbnail 1 -->
+        <div class="thumbnail">
+            <img src="video-thumb1.svg" alt="Cinematic Teaser">
+            <div class="thumbnail-info">
+                <h3>🎥 Cinematic Teaser</h3>
+                <p>Short romantic teaser</p>
+            </div>
+        </div>
+        <!-- Thumbnail 2 -->
+        <div class="thumbnail">
+            <img src="video-thumb2.svg" alt="Full Ceremony">
+            <div class="thumbnail-info">
+                <h3>🎥 Full Ceremony</h3>
+                <p>Complete wedding ceremony</p>
+            </div>
+        </div>
+        <!-- Thumbnail 3 -->
+        <div class="thumbnail">
+            <img src="video-thumb3.svg" alt="Reception Highlights">
+            <div class="thumbnail-info">
+                <h3>🎥 Reception Highlights</h3>
+                <p>Best moments from reception</p>
+            </div>
+        </div>
+        <!-- Thumbnail 4 -->
+        <div class="thumbnail">
+            <img src="video-thumb4.svg" alt="Love Story">
+            <div class="thumbnail-info">
+                <h3>🎥 Love Story</h3>
+                <p>Couple's journey together</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
